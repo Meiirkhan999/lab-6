@@ -1,0 +1,36 @@
+.nav-bar {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 1.5rem;
+  background-color: #1a1a2e;
+  border-bottom: 1px solid #333;
+}
+
+.nav-bar a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-bar a:hover {
+  color: #646cff;
+}
+
+.nav-bar a.active {
+  color: #646cff;
+  text-decoration: underline;
+}
+
+main {
+  padding: 2rem;
+  min-height: calc(100vh - 120px);
+}
+
+.footer {
+  padding: 1rem 1.5rem;
+  text-align: center;
+  background-color: #1a1a2e;
+  border-top: 1px solid #333;
+  color: #888;
+  font-size: 0.9rem;
+}
